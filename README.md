@@ -1,6 +1,6 @@
 # Lucas Rossi González
 
-**Industrial Automation & IIoT Engineer (OT/IT)** · **EU Citizen (No Visa Required)** · **C2 English**  
+**Industrial Automation & IIoT Specialist · Full-Stack OT/IT Developer** · **EU Citizen (No Visa Required)** · **C2 English**
 *Argentina (Remote EU / US · Open to Hybrid / Relocation in EU)*
 
 I bridge factory-floor hardware and enterprise software—from **industrial electrical panels, Delta/Fatek PLCs, OPC UA, and Modbus** up to **modular Node-RED / FlowFuse SCADA & MES platforms, SQL Server, InfluxDB, Python, and ERP integrations**. Previously worked in German industrial actuator manufacturing (**TA Roloff GmbH**), backed by **14+ years of hands-on electrical systems engineering**.
